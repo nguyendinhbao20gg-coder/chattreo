@@ -6,7 +6,7 @@ import requests
 
 TOKEN = os.environ.get(
     "DISCORD_TOKEN",
-    "MTQyOTEwNjkxMjY5NTI5MTkzNQ.GpHmBT.KR0LDD7VHBy_yNC4m_UqHFp7irw-D2WOTF4FDk",
+    "MTQyOTEwNjkxMjY5NTI5MTkzNQ.GBAoF7.ofHAT7Hr9gRmcgItcOnm_4X_vt5Ep-j6TKZr1A",
 ).strip()
 
 CHANNEL_ID = os.environ.get("DISCORD_CHANNEL_ID", "1579042045421559878").strip()
